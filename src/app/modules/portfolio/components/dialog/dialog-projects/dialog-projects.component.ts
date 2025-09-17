@@ -5,7 +5,6 @@ import {
   MatDialogRef,
 } from '@angular/material/dialog';
 
-// Interface
 import { IProjects } from '../../../interface/IProjects.interface';
 
 @Component({

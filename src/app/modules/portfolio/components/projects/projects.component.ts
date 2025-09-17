@@ -1,15 +1,7 @@
 import { Component, inject, signal } from '@angular/core';
-
-// Interface
 import { IProjects } from '../../interface/IProjects.interface';
-
-// Material
 import { MatDialog, MatDialogModule } from '@angular/material/dialog';
-
-// Enum
 import { EDialogPanelClass } from '../../enum/EDialogPanelClass.enum';
-
-// Dialog
 import { DialogProjectsComponent } from '../dialog/dialog-projects/dialog-projects.component';
 
 @Component({
@@ -24,17 +16,158 @@ export class ProjectsComponent {
 
   public arrayProjects = signal<IProjects[]>([
     {
-      src: 'assets/img/projects/vfull.png',
-      alt: 'Projeto Vida FullStack',
-      title: 'Vida FullStack',
+      src: 'assets/img/projects/tl.png',
+      alt: 'Projeto ToDoList',
+      title: 'Projeto ToDoList',
       with: '100px',
       height: '51px',
-      description:
-        '<p>Explore o fascinante mundo do desenvolvimento web no meu blog dedicado exclusivamente ao ecossistema Angular, Front-end, JavaScript, Node.js e TypeScript.</p> <p>Desvende os segredos por trás da construção de interfaces modernas, aprimore suas habilidades de programação front-end quanto back-end e mergulhe em conceitos avançados de JavaScript e TypeScript.</p>',
+      description: `
+        <p>
+          Esse é um gerenciador de tarefas (ToDoList) que permite adicionar, visualizar, concluir, remover tarefas e ver detalhes. 
+          Foi construído usando <strong>React</strong> com <strong>Next.js</strong> e é totalmente responsivo.
+        </p>
+        <p>
+          <strong>Funcionalidades:</strong> Adicionar, listar, concluir, remover e contar tarefas.
+        </p>
+        <p>
+          <strong>Tecnologias:</strong><br/>
+          React, Next.js, TypeScript, Context API, Reducer, Axios, React Icons, CSS Modules.
+        </p>
+        <p>
+          O código é modular, com contexto de tarefas e uso de reducer para atualização de estado eficiente.
+        </p>
+      `,
       links: [
         {
-          name: 'Conheça o Blog',
-          href: 'https://vidafullstack.com.br',
+          name: 'Projeto ToDoList',
+          href: 'https://todo-list-next-seven.vercel.app/',
+        },
+      ],
+    },
+    {
+      src: 'assets/img/projects/fd.png',
+      alt: 'Projeto IgniteFeed',
+      title: 'Projeto IgniteFeed',
+      with: '100px',
+      height: '51px',
+      description: `
+        <p>
+          Feed de Notícias desenvolvido com React (Vite), HTML, CSS e TypeScript. 
+          Responsivo e com funcionalidades como posts, comentários e interações.
+        </p>
+        <p>
+          <strong>Tecnologias:</strong><br/>
+          React com <code>useState</code>, TypeScript, CSS Modules, date-fns.
+        </p>
+        <p>
+          Gerenciamento de estado com funções de evento e renderização reativa.
+        </p>
+      `,
+      links: [
+        {
+          name: 'Projeto IgniteFeed',
+          href: 'https://ignite-feed-gray-beta.vercel.app/',
+        },
+      ],
+    },
+    {
+      src: 'assets/img/projects/gf.png',
+      alt: 'Projeto GitFav',
+      title: 'Projeto GitFav',
+      with: '100px',
+      height: '51px',
+      description: `
+        <p>
+          GitFav é um gerenciador de favoritos para usuários do GitHub. Busca, adiciona e remove perfis, armazenando localmente.
+        </p>
+        <p>
+          <strong>Funcionalidades:</strong> Busca de usuários, exibição de repositórios/seguidores, persistência em LocalStorage.
+        </p>
+        <p>
+          <strong>Tecnologias:</strong><br/>
+          HTML, CSS, JavaScript (DOM API, Fetch API, LocalStorage, ES Modules).
+        </p>
+        <p>
+          Projeto com foco em promises, herança, imutabilidade e boas práticas de modularização.
+        </p>
+      `,
+      links: [
+        {
+          name: 'Projeto GitFav',
+          href: 'https://git-fav-gilt.vercel.app/',
+        },
+      ],
+    },
+    {
+      src: 'assets/img/projects/uv.png',
+      alt: 'Projeto Universe',
+      title: 'Projeto Universe',
+      with: '100px',
+      height: '51px',
+      description: `
+        <p>
+          O projeto Universe é uma SPA que simula a navegação entre páginas sem recarregar o site. 
+          Utiliza JavaScript para atualizar o conteúdo dinamicamente conforme a URL.
+        </p>
+        <p>
+          <strong>Funcionalidades:</strong> Roteamento customizado e injeção de conteúdo sem recarregar.
+        </p>
+        <p>
+          <strong>Tecnologias:</strong> HTML, CSS, JavaScript (DOM e manipulação de rotas).
+        </p>
+      `,
+      links: [
+        {
+          name: 'Projeto Universe',
+          href: 'https://universe-six-omega.vercel.app/',
+        },
+      ],
+    },
+    {
+      src: 'assets/img/projects/ft.png',
+      alt: 'Projeto FocusTimer',
+      title: 'Projeto FocusTimer',
+      with: '100px',
+      height: '51px',
+      description: `
+        <p>
+          FocusTimer é um cronômetro com modos claro/escuro, sons de fundo e foco em produtividade. 
+          Simples e eficaz, ideal para manter o foco em tarefas específicas.
+        </p>
+        <p>
+          <strong>Tecnologias:</strong><br/>
+          HTML, CSS (modo dark/light), JavaScript com ES Modules e manipulação de DOM.
+        </p>
+      `,
+      links: [
+        {
+          name: 'Projeto FocusTimer',
+          href: 'https://git-fav-rbmn.vercel.app/',
+        },
+      ],
+    },
+    {
+      src: 'assets/img/projects/bs.png',
+      alt: 'Projeto Biscoito da Sorte',
+      title: 'Projeto Biscoito da Sorte',
+      with: '100px',
+      height: '51px',
+      description: `
+        <p>
+          Aplicativo interativo onde o usuário pode abrir um biscoito da sorte e visualizar uma mensagem aleatória.
+        </p>
+        <p>
+          <strong>Tecnologias:</strong><br/>
+          HTML (com duas telas screen1/screen2), CSS (animações e responsividade), JavaScript (toggle e EventListeners).
+        </p>
+        <p>
+          <strong>Acessibilidade:</strong> suporte a teclado (<kbd>Enter</kbd>) e uso de unidades <code>rem</code> para responsividade.
+        </p>
+      `,
+      links: [
+        {
+          name: 'Biscoito da sorte',
+          href: 'https://biscoito-da-sorte-dj7g.vercel.app/',
         },
       ],
     },

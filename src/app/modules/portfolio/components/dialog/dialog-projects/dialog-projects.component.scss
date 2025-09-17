@@ -6,6 +6,7 @@
   padding: 10px 30px;
   display: flex;
   flex-direction: column;
+  background-color: var(--grey-010);
 
   header,
   h3,
@@ -24,7 +25,7 @@
       font-size: 22px;
       padding: 0;
       margin: 0;
-      color: var(--black-010);
+      color: var(--white) !important;
     }
 
     button {
@@ -32,12 +33,13 @@
       border: none;
       padding: 0;
       cursor: pointer;
+      color: var(--white);
     }
   }
 
   h3 {
     font-size: 18px;
-    color: var(--black-010);
+    color: var(--white) !important;
   }
 
   article {
