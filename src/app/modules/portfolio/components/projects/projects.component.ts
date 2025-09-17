@@ -9,12 +9,100 @@ import { DialogProjectsComponent } from '../dialog/dialog-projects/dialog-projec
   standalone: true,
   imports: [MatDialogModule],
   templateUrl: './projects.component.html',
-  styleUrl: './projects.component.scss',
+  styleUrls: ['./projects.component.scss'], // Corrigido de styleUrl para styleUrls
 })
 export class ProjectsComponent {
   #dialog = inject(MatDialog);
 
   public arrayProjects = signal<IProjects[]>([
+    {
+      src: 'assets/img/projects/pf.png',
+      alt: 'Projeto Portfólio',
+      title: 'Projeto Portfólio',
+      with: '100px',
+      height: '51px',
+      description: `
+        <p>
+          Este é um portfólio pessoal moderno desenvolvido com Angular 17+, utilizando componentes standalone, lazy loading visual, e boas práticas de arquitetura.
+          Aplicação Single Page Application (SPA) feita com Angular, cujo objetivo é apresentar de forma elegante e performática as informações pessoais, conhecimentos, experiências e projetos desenvolvidos.
+        </p>
+        <p>
+          <strong>Como funciona:</strong>
+        </p>
+        <ul>
+          <li>O componente raiz (<code>AppComponent</code>) usa <code>&lt;router-outlet&gt;</code> para renderizar as rotas.</li>
+          <li>A rota principal carrega o <code>HomeComponent</code>, que apresenta as seções:
+            <ul>
+              <li>Cabeçalho (<code>&lt;app-header /&gt;</code>)</li>
+              <li>Conhecimentos (<code>&lt;app-knowledge /&gt;</code>)</li>
+              <li>Experiências (<code>&lt;app-experiences /&gt;</code>)</li>
+              <li>Projetos (<code>&lt;app-projects /&gt;</code>) que são carregados de forma adiada (<code>@defer</code>) apenas quando visíveis na tela.</li>
+            </ul>
+          </li>
+        </ul>
+        <p>
+          <strong>Observações:</strong>
+        </p>
+        <ul>
+          <li>Uso de diretivas Angular <code>@defer</code>, <code>@placeholder</code> e <code>@error</code> para otimização da experiência do usuário.</li>
+          <li>A estilização é feita com SCSS, organizando estilos base, componentes, layout e tema.</li>
+          <li>Componentes standalone importando apenas os módulos necessários.</li>
+          <li>Modularização para facilitar manutenção e escalabilidade.</li>
+          <li>Interfaces e enums para maior segurança e clareza no código.</li>
+        </ul>
+        <p>
+          <strong>Tecnologias utilizadas:</strong>
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Tecnologia</th>
+              <th>Descrição</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Angular 17+</td>
+              <td>Framework principal</td>
+            </tr>
+            <tr>
+              <td>Angular Router</td>
+              <td>Roteamento</td>
+            </tr>
+            <tr>
+              <td>Angular Standalone Components</td>
+              <td>Modularização simplificada</td>
+            </tr>
+            <tr>
+              <td>Angular Directives (<code>@defer</code>)</td>
+              <td>Lazy loading visual</td>
+            </tr>
+            <tr>
+              <td>SCSS (SASS)</td>
+              <td>Pré-processador CSS</td>
+            </tr>
+            <tr>
+              <td>TypeScript</td>
+              <td>Tipagem estática</td>
+            </tr>
+            <tr>
+              <td>Angular Animations</td>
+              <td>Animações para a interface</td>
+            </tr>
+            <tr>
+              <td>CSS Custom Properties</td>
+              <td>Temas e cores reutilizáveis</td>
+            </tr>
+          </tbody>
+        </table>
+      `,
+      links: [
+        {
+          name: 'Projeto Portfólio',
+          href: '',
+        },
+      ],
+    },
     {
       src: 'assets/img/projects/tl.png',
       alt: 'Projeto ToDoList',
